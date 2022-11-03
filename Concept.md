@@ -2,8 +2,8 @@
 
 |  |
 :-------------------------:|:-------------------------:|:-------------------------:
-![WhatsApp Image 2022-11-03 at 12 34 16](https://user-images.githubusercontent.com/98404201/199711046-a569884b-5c7c-4213-b251-8a340ae01d66.jpeg) | ![WhatsApp Image 2022-11-03 at 12 34 16 (1)](https://user-images.githubusercontent.com/98404201/199711117-b8f65fab-7e26-41b1-b99f-c73f1f9d381f.jpeg) | 
-![WhatsApp Image 2022-11-03 at 12 34 16 (2)](https://user-images.githubusercontent.com/98404201/199711136-384ab4a3-ceca-497d-80a4-5fb225c221f9.jpeg)
+![image](https://user-images.githubusercontent.com/98404201/199711046-a569884b-5c7c-4213-b251-8a340ae01d66.jpeg) | ![image](https://user-images.githubusercontent.com/98404201/199711117-b8f65fab-7e26-41b1-b99f-c73f1f9d381f.jpeg) | 
+![image](https://user-images.githubusercontent.com/98404201/199711136-384ab4a3-ceca-497d-80a4-5fb225c221f9.jpeg)
 
 
 
