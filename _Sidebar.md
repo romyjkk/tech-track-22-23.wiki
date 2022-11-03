@@ -1,2 +1,2 @@
-- https://github.com/romyjkk/tech-track-22-23/wiki/Welkom![Welkom]
-- https://github.com/romyjkk/tech-track-22-23/wiki/Concept[Mijn concept]
+- [Welkom](https://github.com/romyjkk/tech-track-22-23/wiki/Welkom!)
+- [Mijn concept](https://github.com/romyjkk/tech-track-22-23/wiki/Concept)
