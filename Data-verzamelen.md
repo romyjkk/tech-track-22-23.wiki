@@ -27,6 +27,6 @@ Ik heb een bestandje genaamd `data.json` aangemaakt en hier de json ingepompt.
 Ik had de data in Excel natuurlijk al opgeschoond, maar het was helaas nog een rommel dus na dat gedaan te hebben zag het er eindelijk netjes uit.
 Vervolgens heb ik met de regel `import myJson from '../data.json' assert {type: 'json'};` het bestand in mijn JavaScript geïmporteerd en het vervolgens ge-`console.log`-ged. Dit scheen te werken, want hij laat de data in mijn console zien!
 
-![image](https://user-images.githubusercontent.com/98404201/199750155-4ed87208-cadd-4398-852c-5bf24f1eea5d.png)
+![image](https://user-images.githubusercontent.com/98404201/199751307-c0fed8fe-6ad3-451e-afc6-1ab2b52e0886.png)
 
 Geen idee waarom het er zo vreemd uitziet, maar het werkt! Dus ik ben blij.
