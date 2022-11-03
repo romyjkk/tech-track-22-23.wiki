@@ -1,8 +1,6 @@
 # Het idee
 
-![WhatsApp Image 2022-11-03 at 12 34 16](https://user-images.githubusercontent.com/98404201/199711325-d50bf5c5-03ca-416f-9e79-f148102f9fda.jpeg)
-![WhatsApp Image 2022-11-03 at 12 34 16 (1)](https://user-images.githubusercontent.com/98404201/199711341-df4e880e-d65f-4bdb-ae43-d6a375b80af1.jpeg)
-![WhatsApp Image 2022-11-03 at 12 34 16 (2)](https://user-images.githubusercontent.com/98404201/199711353-9c066eae-0308-4d66-9851-6c92cbd0ed7c.jpeg)
+![cats](https://user-images.githubusercontent.com/98404201/199714398-cfb243fc-ed09-4fa9-a480-8ca0627cf777.png)
 
 Voor dit project wilde ik graag iets kiezen wat ik echt heel interessant vind. Ik had gelijk een aantal ideetjes, zoals games, muziek of films.
 Ik had helaas geen idee **hoe** ik dit wilde gaan visualiseren op een originele manier wat ook nog wel te doen was.
