@@ -1,0 +1,1 @@
+Op deze pagina vertel ik over de data die ik verzamelt heb.
