@@ -15,4 +15,18 @@ Ik vond het vrij lastig om datasets te vinden die bij mijn idee passen. De meest
 - [Deze is niet **super** specifiek, maar het is duidelijk waar ze vandaan komen.](https://en.wikipedia.org/wiki/List_of_cat_breeds)
 - [Veel goede informatie, specifiek waar ze vandaan komen.](https://namnguyenwrite.medium.com/where-did-dog-breeds-come-from-5705e5ece771)
 
+Aangezien de data die ik gevonden had niet gelijk geïmporteerd kon worden naar mijn code, heb ik eerst alle data in Excel gezet.
 
+![image](https://user-images.githubusercontent.com/98404201/199749216-e657bcb0-18d8-4234-9c10-e6c096ab2906.png)
+
+Dit moest nog een beetje opgeschoond worden, dus dat heb ik gedaan. Van mijn klasgenoot hoorde ik dat je een Excel bestand kunt omzetten naar .json en zo de data in je repository kunt zetten. Dit is me gelukt! 🥳
+Ik heb een bestandje genaamd `'data.json'` aangemaakt en hier de json ingepompt.
+
+![image](https://user-images.githubusercontent.com/98404201/199749679-7773f2fb-8967-40c1-9d46-3d9759bb5bf3.png)
+
+Ik had de data in Excel natuurlijk al opgeschoond, maar het was helaas nog een rommel dus na dat gedaan te hebben zag het er eindelijk netjes uit.
+Vervolgens heb ik met de regel `import myJson from '../data.json' assert {type: 'json'};` het bestand in mijn JavaScript geïmporteerd en het vervolgens ge-`console.log`-ged. Dit scheen te werken, want hij laat de data in mijn console zien!
+
+![image](https://user-images.githubusercontent.com/98404201/199750155-4ed87208-cadd-4398-852c-5bf24f1eea5d.png)
+
+Geen idee waarom het er zo vreemd uitziet, maar het werkt! Dus ik ben blij.
