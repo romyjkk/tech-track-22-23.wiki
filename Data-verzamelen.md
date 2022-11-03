@@ -11,7 +11,7 @@ Ik vond het vrij lastig om datasets te vinden die bij mijn idee passen. De meest
 - [Nog meer foto's.](https://www.kaggle.com/datasets/crawford/cat-dataset)
 - [Hier vind je veel feitjes over de verschillende katten. Maar of dit een dataset is die ik kan importeren, geen idee.](https://www.purina.com/cats/cat-breeds)
 - [Nog een bron met feitjes, dit keer over honden.](https://www.pedigree.com.ph/dog-breeds)
-- [JOin To ViEw ThiS FiLe](https://data.world/datanerd/cat-vs-dog-popularity-in-u-s)
+- [Bruikbare dataset voor de populariteit van katten vs honden. Misschien niet specifiek genoeg voor mijn project.](https://data.world/datanerd/cat-vs-dog-popularity-in-u-s)
 - [Deze is niet **super** specifiek, maar het is duidelijk waar ze vandaan komen.](https://en.wikipedia.org/wiki/List_of_cat_breeds)
 - [Veel goede informatie, specifiek waar ze vandaan komen.](https://namnguyenwrite.medium.com/where-did-dog-breeds-come-from-5705e5ece771)
 
