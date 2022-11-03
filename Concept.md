@@ -1,5 +1,6 @@
 # Het idee
 
+| |
 :-------------------------:|:-------------------------:|:-------------------------:
 ![WhatsApp Image 2022-11-03 at 12 34 16](https://user-images.githubusercontent.com/98404201/199710626-1f637ae1-a08f-4c06-9ad8-8d6540b31c05.jpeg) |
 ![WhatsApp Image 2022-11-03 at 12 34 16 (1)](https://user-images.githubusercontent.com/98404201/199710645-68244fe5-e2e1-48a1-8c29-2a2ae81885f0.jpeg) |
