@@ -1,6 +1,7 @@
 # Het idee
 
 ![cats](https://user-images.githubusercontent.com/98404201/199714398-cfb243fc-ed09-4fa9-a480-8ca0627cf777.png)
+<figcaption>Hoi</figcaption>
 
 Voor dit project wilde ik graag iets kiezen wat ik echt heel interessant vind. Ik had gelijk een aantal ideetjes, zoals games, muziek of films.
 Ik had helaas geen idee **hoe** ik dit wilde gaan visualiseren op een originele manier wat ook nog wel te doen was.
