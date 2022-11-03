@@ -1,0 +1,1 @@
+Op deze pagina vertel ik over mijn concept.
