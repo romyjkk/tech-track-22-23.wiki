@@ -1,2 +1,3 @@
 - [Welkom](https://github.com/romyjkk/tech-track-22-23/wiki/Welkom!)
 - [Mijn concept](https://github.com/romyjkk/tech-track-22-23/wiki/Concept)
+- [Data verzamelen](https://github.com/romyjkk/tech-track-22-23/wiki/Data-verzamelen)
