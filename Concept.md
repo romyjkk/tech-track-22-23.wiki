@@ -12,3 +12,7 @@ Toen kwam mijn vriend ermee dat ik het misschien wel over katten kon doen, Aange
 
 Tijdens de les hebben we feedback gekregen over ons idee. Het leek mij best lame om **alleen** de dieren op een kaart te visualiseren, dat is natuurlijk totaal niet interactief.
 Mijn docent gaf me wat handige tips. Zo zou ik kunnen beginnen met één kattensoort **per** continent. Ik zou extra feitjes kunnen verzamelen, die ook weergegeven kunnen worden in de kaart, door bijvoorbeeld over de kat heen te hoveren met je muis. Ook zou ik kunnen visualiseren hoe populair de rassen zijn, door middel van een bolletje wat groter wordt als het ras populairder is. Ik denk dat het uitwerken hiervan al best een challenge voor mij zal zijn, dus dit lijkt mij een mooi begin. Ook kan ik zoveel mogelijk dingen bedenken als ik maar wil, ze hoeven toch niet allemaal uitgewerkt te worden.
+
+## Eerste iteratie
+
+Ik denk dat ik begin met alleen katten. Het zal voor mij al lastig genoeg zijn om de elementen die ik er momenteel in wil te verwerken. Als dat allemaal lukt, moet ik er alleen achter komen hoe ik met radio buttons andere data in kaart kan brengen en dan kan ik er ook andere diersoorten inzetten, zoals honden, konijnen en vissen.
