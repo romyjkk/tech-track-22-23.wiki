@@ -2,7 +2,7 @@
 
 ![download (32)](https://user-images.githubusercontent.com/98404201/199715413-be566784-c658-4506-84dd-bc0bb4259424.jpg)
 
-Ik vond het vrij lastig om datasets te vinden die bij mijn idee passen. De meeste sets die ik kan vonden bestonden alleen uit foto's van huisdieren, of had te maken met de PetFinder API wat helaas niet bij mijn concept past. Wel heb ik linkjes genoteerd.
+Ik vond het vrij lastig om datasets te vinden die bij mijn idee passen. De meeste sets die ik kan vonden bestonden alleen uit foto's van huisdieren, of had te maken met de PetFinder API wat helaas niet bij mijn concept past. Wel heb ik linkjes genoteerd die ik zeker kan gaan gebruiken.
 
 - [In deze set vind je wel rassen, maar ook deze horen bij PetFinder.](https://www.kaggle.com/datasets/ma7555/cat-breeds-dataset)
 - [Hier vind je ook weer genoeg rassen, maar het gaat hier om foto's en niet om waar zij vandaan komen.](https://www.kaggle.com/datasets/zippyz/cats-and-dogs-breeds-classification-oxford-dataset)
