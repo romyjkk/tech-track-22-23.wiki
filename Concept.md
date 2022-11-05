@@ -19,6 +19,6 @@ Ik denk dat ik begin met alleen katten. Het zal voor mij al lastig genoeg zijn o
 
 ## Schetsen
 
-![cat worldmap](https://user-images.githubusercontent.com/98404201/200114045-3d61eefd-66e9-4183-b3f2-8f6b2d3dbcf2.png)
+![cat worldmap](https://user-images.githubusercontent.com/98404201/200114133-fef3d49d-4642-4e2c-a26c-e674c0d786b3.png)
 
 Mijn idee is om de data op deze manier te weergeven. Hoe ik het precies ga doen met feitjes weet ik nog niet helemaal, maar waarschijnlijk word dit on-click of als je er overheen hovert.
