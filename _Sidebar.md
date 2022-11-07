@@ -4,7 +4,7 @@ Concept
 
 Visueel
 - [Schetsen](https://github.com/romyjkk/tech-track-22-23/wiki/Schetsen)
-- [De Website]()
+- [De Website](https://github.com/romyjkk/tech-track-22-23/wiki/De-Website)
 
 Code
 - [De eerste stapjes](https://github.com/romyjkk/tech-track-22-23/wiki/Eerste-stapjes)
