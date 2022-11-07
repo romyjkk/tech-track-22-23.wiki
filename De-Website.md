@@ -1,1 +1,1 @@
-Hier vind je de visuele aspecten van mijn website.
+Naast de chart(s) die ik op mijn website wil laten zien, wil ik meer dingen die cat-related zijn laten zien. Zoals een paw print die, wanneer je er overheen hovert, een geluidje maakt. 
