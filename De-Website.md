@@ -1,0 +1,1 @@
+Hier vind je de visuele aspecten van mijn website.
