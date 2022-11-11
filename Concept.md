@@ -22,3 +22,5 @@ Ik denk dat ik begin met alleen katten. Het zal voor mij al lastig genoeg zijn o
 ![cat worldmap](https://user-images.githubusercontent.com/98404201/200114324-f582e9d7-5b1d-44ce-ae16-76f1762f937a.png)
 
 Mijn idee is om de data op deze manier te weergeven. Hoe ik het precies ga doen met feitjes weet ik nog niet helemaal, maar waarschijnlijk word dit on-click of als je er overheen hovert (als een tooltip maybe?).
+
+![cat worldmap with details](https://user-images.githubusercontent.com/98404201/201360707-3cfd23b3-b6c2-4bd7-b849-128c5a2b3201.png)
