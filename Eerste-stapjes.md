@@ -13,3 +13,9 @@ Volgens m'n docent kon je, als je een kaart wilde inladen, het best met Leaflet.
 Ik heb nog niet echt gekeken naar de code en of ik begrijp wat er gebeurt maar dat komt nog wel. Dit is wel echt de basis van de basis, de kaart is echt super lelijk en ook staat hij op London ingesteld terwijl ik dat niet wil. Als ik de normale coördinaten van bv. Amsterdam erin zet dan pakt hij hem niet.
 
 ![image](https://user-images.githubusercontent.com/98404201/201342934-ab1ceefa-573c-4c66-b374-17a229ace622.png)
+
+Na een te lange tijd kwam ik erachter dat `.setView([51.505, -0.09], 2);` niet alleen coördinaten zijn, maar dat tussen de haakjes ook de zoom wordt meegegeven. Deze stond best ver ingezoomed, wat ik niet mooi of handig vond. Ik probeerde eerst de coördinaten aan te passen zodat hij Amsterdam zou laten zien, maar dat wilde me niet lukken. Ik heb de zoom nu op *2* staan, waardoor je genoeg uit bent gezoomed om het grootste gedeelte van onze aarde te zien. Ik heb ook een `minZoom` toegevoegd, zodat je niet te ver uit kunt zoomen. Op deze manier zie je gelijk een overzicht van het grootste gedeelte van de wereld.
+
+![image](https://user-images.githubusercontent.com/98404201/201519090-33310027-5aac-48a4-9e61-a61c8bb45092.png)
+![image](https://user-images.githubusercontent.com/98404201/201519093-e5026219-b661-4eb1-9c9f-a74b90933534.png)
+
