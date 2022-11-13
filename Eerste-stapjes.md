@@ -14,7 +14,7 @@ Ik heb nog niet echt gekeken naar de code en of ik begrijp wat er gebeurt maar d
 
 ![image](https://user-images.githubusercontent.com/98404201/201342934-ab1ceefa-573c-4c66-b374-17a229ace622.png)
 
-Na een te lange tijd kwam ik erachter dat `.setView([51.505, -0.09], 2);` niet alleen coördinaten zijn, maar dat tussen de haakjes ook de zoom wordt meegegeven. Deze stond best ver ingezoomed, wat ik niet mooi of handig vond. Ik probeerde eerst de coördinaten aan te passen zodat hij Amsterdam zou laten zien, maar dat wilde me niet lukken. Ik heb de zoom nu op *2* staan, waardoor je genoeg uit bent gezoomed om het grootste gedeelte van onze aarde te zien. Ik heb ook een `minZoom` toegevoegd, zodat je niet te ver uit kunt zoomen. Op deze manier zie je gelijk een overzicht van het grootste gedeelte van de wereld.
+Na een te lange tijd kwam ik erachter dat `.setView([51.505, -0.09], 2);` niet alleen coördinaten zijn, maar dat tussen de haakjes ook de zoom wordt meegegeven. Deze stond best ver ingezoomed, wat ik niet mooi of handig vond. Ik heb uiteindelijk de coördinaten van Amsterdam erin gekregen, maar ook heb ik de zoom nu op *2* staan, waardoor je genoeg uit bent gezoomed om het grootste gedeelte van onze aarde te zien. Hij staat dus niet ingezoomed op Amsterdam. Ik heb ook een `minZoom` toegevoegd, zodat je niet te ver uit kunt zoomen. Op deze manier zie je gelijk een overzicht van het grootste gedeelte van de wereld.
 
 ![image](https://user-images.githubusercontent.com/98404201/201519093-e5026219-b661-4eb1-9c9f-a74b90933534.png)
 
