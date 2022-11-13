@@ -30,3 +30,7 @@ Het is me ondertussen ook gelukt om een popup toe te voegen, met deze code:
     .openOn(map);`
 
 Ik vind dit alleen niet optimaal, aangezien ik op deze manier alle data handmatig in mijn main.js bestand moet zetten. Ook heb ik het gevoel dat dit het minimale is, ik weet niet of ik hiermee foto's en feitjes weer kan geven. Maar goed, we gaan het zien.
+
+![image](https://user-images.githubusercontent.com/98404201/201522645-ea77e50e-ed78-4719-99fa-8ce26fa31470.png)
+
+Ik heb ook een custom icon toegevoegd met een popup als je erop klikt, maar zoals je kunt zien is de positioning een beetje whack.
