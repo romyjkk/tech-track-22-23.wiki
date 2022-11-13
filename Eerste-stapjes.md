@@ -18,3 +18,4 @@ Na een te lange tijd kwam ik erachter dat `.setView([51.505, -0.09], 2);` niet a
 
 ![image](https://user-images.githubusercontent.com/98404201/201519093-e5026219-b661-4eb1-9c9f-a74b90933534.png)
 
+Ik weet niet hoe ik de map visueel anders kan maken, maar als hij zo ver uitgezoomed staat vind ik hem best mooi. Nu wordt het tijd om data in de map te zetten.
