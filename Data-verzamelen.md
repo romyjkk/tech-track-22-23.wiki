@@ -30,3 +30,7 @@ Vervolgens heb ik met de regel `import myJson from '../data.json' assert {type: 
 ![image](https://user-images.githubusercontent.com/98404201/199751307-c0fed8fe-6ad3-451e-afc6-1ab2b52e0886.png)
 
 Geen idee waarom het er zo vreemd uitziet, maar het werkt! Dus ik ben blij.
+
+## Meer data
+
+Ik wil niet alleen het ras en waar zij vandaan komen showcasen, maar ook wat feitjes en foto's. Ik weet niet of het mogelijk is om foto's in een json bestand te zetten dus dat moet ik maar even gaan opzoeken.
