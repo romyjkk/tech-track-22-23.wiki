@@ -33,4 +33,4 @@ Ik vind dit alleen niet optimaal, aangezien ik op deze manier alle data handmati
 
 ![image](https://user-images.githubusercontent.com/98404201/201522645-ea77e50e-ed78-4719-99fa-8ce26fa31470.png)
 
-Ik heb ook een custom icon toegevoegd met een popup als je erop klikt, maar zoals je kunt zien is de positioning een beetje whack.
+Ik heb ook een custom icon toegevoegd met een popup als je erop klikt, maar zoals je kunt zien is de positioning een beetje wack.
