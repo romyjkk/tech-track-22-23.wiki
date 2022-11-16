@@ -17,6 +17,10 @@ Toch vond ik dit niet helemaal handig, aangezien je op deze manier al je data ha
 
 Het volgende wat ik heb geprobeerd was het toevoegen van een custom icon en daarop weer een popup, maar de positioning is heel vreemd en ik heb geen idee hoe ik dat moet fixen.
 
+![image](https://user-images.githubusercontent.com/98404201/202205680-53dfcd2b-9334-4983-87f7-59f2af86c0f5.png)
+
+Ik heb er nog meer toegevoegd, maar ik ben er niet super enthousiast over.
+
 ## GeoJSON
 
 Op de site van Leaflet vond ik een tutorial over geoJSON, dus besloot ik dat te proberen.
