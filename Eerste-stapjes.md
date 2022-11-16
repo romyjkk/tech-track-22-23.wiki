@@ -19,18 +19,3 @@ Na een te lange tijd kwam ik erachter dat `.setView([51.505, -0.09], 2);` niet a
 ![image](https://user-images.githubusercontent.com/98404201/201519093-e5026219-b661-4eb1-9c9f-a74b90933534.png)
 
 Ik weet niet hoe ik de map visueel anders kan maken, maar als hij zo ver uitgezoomed staat vind ik hem best mooi. Nu wordt het tijd om data in de map te zetten.
-
-![image](https://user-images.githubusercontent.com/98404201/201519489-6bd14819-9019-45c7-a117-49d5655d2d52.png)
-
-Het is me ondertussen ook gelukt om een popup toe te voegen, met deze code:
-
-`let popup = L.popup()
-    .setLatLng([9.005401, 38.763611])
-    .setContent("The Abyssinian, Ethiopia")
-    .openOn(map);`
-
-Ik vind dit alleen niet optimaal, aangezien ik op deze manier alle data handmatig in mijn main.js bestand moet zetten. Ook heb ik het gevoel dat dit het minimale is, ik weet niet of ik hiermee foto's en feitjes weer kan geven. Maar goed, we gaan het zien.
-
-![image](https://user-images.githubusercontent.com/98404201/201522645-ea77e50e-ed78-4719-99fa-8ce26fa31470.png)
-
-Ik heb ook een custom icon toegevoegd met een popup als je erop klikt, maar zoals je kunt zien is de positioning een beetje wack.
