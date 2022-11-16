@@ -16,3 +16,15 @@ Toch vond ik dit niet helemaal handig, aangezien je op deze manier al je data ha
 ![image](https://user-images.githubusercontent.com/98404201/201522645-ea77e50e-ed78-4719-99fa-8ce26fa31470.png)
 
 Het volgende wat ik heb geprobeerd was het toevoegen van een custom icon en daarop weer een popup, maar de positioning is heel vreemd en ik heb geen idee hoe ik dat moet fixen.
+
+## GeoJSON
+
+Op de site van Leaflet vond ik een tutorial over geoJSON, dus besloot ik dat te proberen.
+Ik heb het op meerdere manieren geprobeerd, maar voor nu leek dit mij het snelste:
+
+![image](https://user-images.githubusercontent.com/98404201/202189537-afa7ac15-edde-4344-8339-73b91039b218.png)
+![image](https://user-images.githubusercontent.com/98404201/202189792-35421526-a90c-49d3-9f23-e56ac0c97461.png)
+
+Een object met daarin arrays van de data. Ik wist nog niet hoe ik hier een naam aan toe kon voegen, maar er staan in ieder geval markers op de plekken waar ze moeten staan.
+
+![image](https://user-images.githubusercontent.com/98404201/202190533-9860ad96-7b3e-4a5e-bd66-78b561e189ed.png)
