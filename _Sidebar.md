@@ -8,3 +8,4 @@ Visueel
 
 Code
 - [De eerste stapjes](https://github.com/romyjkk/tech-track-22-23/wiki/Eerste-stapjes)
+- [Data inladen in de kaart](https://github.com/romyjkk/tech-track-22-23/wiki/De-data-in-de-kaart)
