@@ -1,4 +1,4 @@
-# De eerste pogingen
+# Inladen van de kaart
 
 ![angry-cat](https://user-images.githubusercontent.com/98404201/199762183-ba059b32-db7e-4af0-ab2f-5ca27718270e.gif)
 
