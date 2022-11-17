@@ -36,6 +36,6 @@ Een object met daarin arrays van de data. Ik wist nog niet hoe ik hier een naam 
 Ik heb de manier wat omgegooid, en daar feedback op gekregen. Volgens mijn docent kon je het json bestand ook via **d3** inladen, in plaats van de code die ik gebruikt had. Toch wilde dit niet helemaal lukken. Wel is het met de oude manier gelukt om de coördinaten in te laden met de volgende code:
 
 ![image](https://user-images.githubusercontent.com/98404201/202428464-712287f7-fd2e-416b-8d13-d63fcdf432da.png)
-![image](https://user-images.githubusercontent.com/98404201/202412791-44aa72e5-664f-4f1f-9c48-d55fd6dc33d6.png)
+![image](https://user-images.githubusercontent.com/98404201/202428558-b70a152e-c5c3-4cfd-8870-9e308542113e.png)
 
 Dit was al een hele stap!
