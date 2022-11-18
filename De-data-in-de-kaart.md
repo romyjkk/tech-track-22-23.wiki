@@ -39,3 +39,10 @@ Ik heb de manier wat omgegooid, en daar feedback op gekregen. Volgens mijn docen
 ![image](https://user-images.githubusercontent.com/98404201/202428558-b70a152e-c5c3-4cfd-8870-9e308542113e.png)
 
 Dit was al een hele stap!
+
+## D3
+
+Van mijn docent kreeg ik te horen dat het mogelijk was om je JSON bestand in te laden via D3. Dit wilde ik graag proberen, maar wat ik ook deed, het werkte niet. In de volgende les vroeg ik het nogmaals en uiteindelijk zijn we op de volgende code gekomen:
+
+`d3.json("../coordinates.json").then(d => console.log(d[0]))
+    .catch(e => console.log("Laden niet gelukt"));`
