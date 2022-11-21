@@ -11,5 +11,5 @@ De kaart
 - [Data inladen in de kaart](https://github.com/romyjkk/tech-track-22-23/wiki/De-data-in-de-kaart)
 
 De barchart
-- [Het maken van de barchart]
+- [Het maken van de barchart](https://github.com/romyjkk/tech-track-22-23/wiki/Het-maken-van-de-barchart)
 - [Filtreren]
