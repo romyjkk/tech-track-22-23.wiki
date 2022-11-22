@@ -4,4 +4,11 @@ Ik besloot even een pauze te nemen van het gekloot met de map. Dit kwam goed uit
 
 ![image](https://user-images.githubusercontent.com/98404201/203073080-427f0b3c-1c67-4438-a520-c1cd56eca517.png)
 
-Het JSON bestand is ingeladen in de JavaScript en in mijn HTML heb ik een `<section>` gemaakt waar de chart in zal komen (denk ik, ik weet niet zo goed hoe het werkt).
+Ik heb een tijdje in Codepen gekut om het voor mekaar te krijgen, maar het wilde niet helemaal lukken. Uiteindelijk heb ik het formaat van mijn data verandert:
+
+![image](https://user-images.githubusercontent.com/98404201/203341042-4c526d0f-29d4-4055-aee1-c65ee482903a.png)
+
+(Dit is nog in JavaScript)
+Hierna wilde het wel lukken, en heb ik deze chart neergezet:
+
+![image](https://user-images.githubusercontent.com/98404201/203341161-2331900c-809b-4b5a-9d1b-d09bbd90be71.png)
