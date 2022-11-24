@@ -6,7 +6,17 @@ Ik besloot even een pauze te nemen van het gekloot met de map. Dit kwam goed uit
 
 Ik heb een tijdje in Codepen gekut om het voor mekaar te krijgen, maar het wilde niet helemaal lukken. Uiteindelijk heb ik het formaat van mijn data verandert:
 
-![image](https://user-images.githubusercontent.com/98404201/203341042-4c526d0f-29d4-4055-aee1-c65ee482903a.png)
+`const data1 =`
+  `[{"place": 10, "breed": "Sphynx"},`
+  `{"place": 9, "breed": "Scottish Fold"},`
+  `{"place": 8, "breed": "American Shorthair"},`
+  `{"place": 7, "breed": "Abyssinian"},`
+  `{"place": 6, "breed": "British Shorthair"},`
+  `{"place": 5, "breed": "Devon Rex"},`
+  `{"place": 4, "breed": "Persian"},`
+  `{"place": 3, "breed": "Exotic shorthair"},`
+  `{"place": 2, "breed": "Maine Coon"},`
+  `{"place": 1, "breed": "Ragdoll"}]`
 
 (Dit is nog in JavaScript)
 Hierna wilde het wel lukken, en heb ik deze chart neergezet met behulp van [deze](https://blog.risingstack.com/d3-js-tutorial-bar-charts-with-javascript/) pagina:
