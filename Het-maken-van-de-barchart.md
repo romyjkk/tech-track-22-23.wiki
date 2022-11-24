@@ -9,6 +9,22 @@ Ik heb een tijdje in Codepen gekut om het voor mekaar te krijgen, maar het wilde
 ![image](https://user-images.githubusercontent.com/98404201/203341042-4c526d0f-29d4-4055-aee1-c65ee482903a.png)
 
 (Dit is nog in JavaScript)
-Hierna wilde het wel lukken, en heb ik deze chart neergezet:
+Hierna wilde het wel lukken, en heb ik deze chart neergezet met behulp van [deze](https://blog.risingstack.com/d3-js-tutorial-bar-charts-with-javascript/) pagina:
 
 ![image](https://user-images.githubusercontent.com/98404201/203341161-2331900c-809b-4b5a-9d1b-d09bbd90be71.png)
+
+# In mijn project
+
+Het was nogal een gekut om het voor mekaar te krijgen, de bar chart wilde maar niet werken in mijn eigen project. Nou scheen het dus dat mijn code voor het aanmaken van de barchart al uitgevoerd werd voordat mijn JSON bestand ingeladen was. Dus heeft m'n docent mij geholpen door de code in een functie te zetten die pas uitvoerde wanneer de data geladen was:
+
+![image](https://user-images.githubusercontent.com/98404201/203789161-cdd577df-6412-4a6a-9a8f-c620c931434b.png)
+
+Vervolgens heb ik de code in de function `makeChart` gezet en wilde hij wel laden.
+
+![image](https://user-images.githubusercontent.com/98404201/203789244-8e166ff7-8f98-4341-91ca-855582e31aca.png)
+
+Nou ziet dit er natuurlijk niet uit, ik wilde de bars graag vervangen door png plaatjes van katten en tooltips toevoegen zodat je weet wat voor kat er staat. Ik begon met de tooltip, met behulp van de code van mijn docent uit [deze](https://codepen.io/vijnv/pen/RwJKBeO?editors=1010) CodePen. Dit werkte!
+
+![image](https://user-images.githubusercontent.com/98404201/203789606-3411040e-ddd0-416b-b093-2dcadacac2d1.png)
+
+Nu nog het aanpassen van de bars.
