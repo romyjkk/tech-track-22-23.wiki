@@ -12,4 +12,4 @@ De kaart
 
 De barchart
 - [Het maken van de barchart](https://github.com/romyjkk/tech-track-22-23/wiki/Het-maken-van-de-barchart)
-- [Filtreren]
+- [Filtreren](https://github.com/romyjkk/tech-track-22-23/wiki/Filtreren)
