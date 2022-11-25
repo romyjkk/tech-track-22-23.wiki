@@ -47,3 +47,5 @@ Van mijn docent kreeg ik te horen dat het mogelijk was om je JSON bestand in te 
 
 `d3.json("../coordinates.json").then(d => console.log(d[0]))
     .catch(e => console.log("Laden niet gelukt"));`
+
+Ondanks dat ik het bestand kon console-loggen, 
