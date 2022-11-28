@@ -38,7 +38,7 @@ Zoals ik eerder al zei, wilde ik graag dat de bars eruit zagen als de katten. Ho
 Op deze manier maak je een patroon aan. Ik moest hiervoor wel alle plaatjes uitsnijden aangezien, wanneer je googled op "PNG" je vaak een fake tegen komt, super vervelend. Hierna moest ik de juiste afmetingen weten. Het duurde me even, maar uiteindelijk heb ik alle plaatjes erin gezet.
 
 Vervolgens kon ik in de code voor de rectangle die ik aanmaak deze lijn toevoegen:
-`.attr("fill", (d) => `url(#${d.image})`)`
+`.attr("fill", (d) => ``url(#${d.image})``)`
 Hiermee voeg ik een attribute toe, in dit geval een fill. De `d` staat voor de data, en aangezien ik de image heb aangeroepen in mijn JSON bestand kan hij hem met `d.image` vinden.
 
 `{"category": "The World", "place": 10, "breed": "Sphynx", "image": "Sphynx"}`
