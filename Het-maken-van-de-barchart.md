@@ -28,3 +28,19 @@ Nou ziet dit er natuurlijk niet uit, ik wilde de bars graag vervangen door png p
 ![image](https://user-images.githubusercontent.com/98404201/203789606-3411040e-ddd0-416b-b093-2dcadacac2d1.png)
 
 Nu nog het aanpassen van de bars.
+
+# Custom bars
+
+Zoals ik eerder al zei, wilde ik graag dat de bars eruit zagen als de katten. Hoe ik dit moest gaan doen, wist ik niet, dus ook dit besloot ik te vragen aan mijn docent. Hij zei dat ik van mijn png plaatjes svg's kon maken. Dit kan gewoon in je HTML, op deze manier:
+
+![image](https://user-images.githubusercontent.com/98404201/204309496-0fb82d06-9a75-40a6-84cd-31246d95334f.png)
+
+Op deze manier maak je een patroon aan. Ik moest hiervoor wel alle plaatjes uitsnijden aangezien, wanneer je googled op "PNG" je vaak een fake tegen komt, super vervelend. Hierna moest ik de juiste afmetingen weten. Het duurde me even, maar uiteindelijk heb ik alle plaatjes erin gezet.
+
+Vervolgens kon ik in de code voor de rectangle die ik aanmaak deze lijn toevoegen:
+`.attr("fill", (d) => `url(#${d.image})`)`
+Hiermee voeg ik een attribute toe, in dit geval een fill. De `d` staat voor de data, en aangezien ik de image heb aangeroepen in mijn JSON bestand kan hij hem met `d.image` vinden.
+
+`{"category": "The World", "place": 10, "breed": "Sphynx", "image": "Sphynx"}`
+
+
