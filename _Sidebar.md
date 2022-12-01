@@ -11,7 +11,7 @@ De code
 
 Research
 - [Artikels en zelfstudie](https://github.com/romyjkk/tech-track-22-23/wiki/Artikels)
-- [Lessen & gastcollege week 1]()
-- [Lessen & gastcollege week 2]()
-- [Lessen & gastcollege week 3]()
-- [Lessen & gastcollege week 4]()
+- [Lessen week 1](https://github.com/romyjkk/tech-track-22-23/wiki/Lessen-week-1)
+- [Lessen & gastcollege week 2](https://github.com/romyjkk/tech-track-22-23/wiki/Lessen-&-gastcollege-week-2)
+- [Lessen & gastcollege week 3](https://github.com/romyjkk/tech-track-22-23/wiki/Lessen-&-gastcollege-week-3)
+- [Lessen & gastcollege week 4](https://github.com/romyjkk/tech-track-22-23/wiki/Gastcollege-week-4)
