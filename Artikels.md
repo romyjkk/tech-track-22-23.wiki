@@ -197,3 +197,170 @@ You can filter an array of different objects, syntax:
 `console.log(newArray);`
 
 This will only show the specified key.
+
+# Week 2
+
+## D3
+
+D3 is flexible, you can do whatever you want - creative freedom.
+There’s many different possibilities, like animation.
+
+****Observable**** → the ideal environment for learning D3: it simplifies code with dataflow. You can add interaction or animation with almost no code.
+
+## Data Visualization with D3
+
+The `select()` method selects one element from the document.
+The `append()` method takes an argument for the element you want to add to the document.
+The `text()` method either sets the text of the selected node, or gets the current text.
+
+D3 also has the `selectAll()` method to select a group of elements.
+
+The `data()` method is used on a selection of DOM elements to attach the data to those elements.
+The `enter()` method is used to create a new element in the document for every piece of data in the set.
+When `enter()` is combined with the `data()` method, it looks at the selected elements from the page and compares them to the number of data items in the set.
+
+The D3 `text()` method can take a string or a callback function as an argument.
+
+D3 lets you add inline CSS using the `style()` method.
+
+You can use a callback function in the `style()` method to change the styling for different elements.
+
+`d` is used to represent the data point.
+
+It’s easier to add a class to elements and style that class one time.
+You can use `attr()` to add any HTML attribute to an element, including a class name. It works the same as `style()`: it takes comma seperated values and can use a callback function. Syntax on how to add a class to a selection:
+
+`selection.attr("class", "container");`
+
+SVG stands for Scalable Vector Graphics
+SVG shapes for a web page must go in the `svg` tag in HTML.
+
+Creating and appending a `div` for each item in the dataset:
+
+```jsx
+d3.select("body").selectAll("div")
+  .data(dataset)
+  .enter()
+  .append("div")
+```
+
+The placement of an svg rectangle is handled by the x and y attributes.
+For a bar chart for example, the bars should sit on the same vertical level, which means the y value stays the same.
+Any method that’s chained after `data()` is run once for each item in the data set.
+Syntax for making each bar in a a bar chart have a different position:
+
+`.attr("x", (d, i) => {` (d → data point value, i → the index of the data point)
+
+`return i * 30`
+
+`})`
+
+You can also dynamically change the height of each bar.
+
+**Invert SVG elements** → `y = heightOfSVG - heightOfBar` → `y = h - i * d`
+
+D3 lets you label a graph element, like a bar, using the SVG `text` element. Just like `rect`, it needs to have `x` and `y` attributes to place it on the SVG canvas. It also needs to access the data to display the values.
+
+You can use `attr()` and then the `:hover` pseudo-class to add hover effects.
+
+A **************tooltip************** shows more information about an item on a page when the user hovers over the item. You can do that, for example, by using the SVG `title` element.
+
+Syntax for something: `.text((d, i) => d)`
+
+SVG has a `circle` tag to create a circle shape. It works a lot like `rect`.
+
+A circle has three main attributes. The `cx` and `cy` attributes are coordinates. This is where the center of the shape will be on the SVG canvas. The `r`adius attribute gives the size of the circle. All three can use a callback function to set their values dynamically.
+
+`scales` are functions that tell the program how to map a set of raw data points onto the pixels of the SVG canvas.
+For linear scale (quantitative data) you can use `scaleLinear()`.
+`const scale = d3.scaleLinear()`
+
+The value ranges from 50 to 480 → this is the input information for a scale, also known as the **domain**. You want to map them between 10 and 500 units. This is the **********range**********.
+The `domain()` and `range()` methods set these values for the scale. They both take an array of at least two elements as an argument.
+
+D3 has two methods - `min()` and `max()` to return the minimum and maximum values in a dataset.
+
+The `min()` and `max()` methods are useful to help set the scale.
+
+```jsx
+const dataset = [
+  [ 34,    78 ],
+  [ 109,   280 ],
+  [ 310,   120 ],
+  [ 79,    411 ],
+  [ 420,   220 ],
+  [ 233,   145 ],
+  [ 333,   96 ],
+  [ 222,   333 ],
+  [ 78,    320 ],
+  [ 21,    123 ]
+];
+const w = 500;
+const h = 500;
+
+const padding = 30;
+const xScale = d3.scaleLinear()
+  .domain([0, d3.max(dataset, (d) => d[0])])
+  .range([padding, w - padding]);
+```
+
+In this example the domain goes from **0** to the **************maximum************** in the set. The range uses the SVG canvas’ width `w`, but also includes some padding.
+
+Scale functions keep the data within the screen’s plotting area.
+You don’t need to apply scales when you display the actual data value, for example, in the `text()` method for a tooltip or label.
+
+Another way to improve a scatter plot → add an x-axis and y-axis.
+D3 has two methods - `axisLeft()` and `axisBottom()` to render both. An example to create an x-axis based on the `xScale` :
+`const xAxis = d3.axisBottom(xScale);`
+The next step is to render the axis on the SVG canvas. You can use a general SVG component, the `g` element, to do that. It stands for group.
+The last step is applying a `transform` attribute to position the axis on the SVG canvas in the right place. Positioning axis needs `translate`. Making an x + y-axis:
+
+```jsx
+const xAxis = d3.axisBottom(xScale);
+const yAxis = d3.axisLeft(yScale);
+
+    svg.append("g")
+       .attr("transform", "translate(0," + (h - padding) + ")")
+       .call(xAxis);
+
+   svg.append("g")
+      .attr("transform", "translate(" + padding + ",0)")
+      .call(yAxis);
+```
+
+## JSON APIs and AJAX
+
+If you want your code to execute only once your page finished loading → use `DOMContentLoaded`:
+
+```jsx
+document.addEventListener('DOMContentLoaded', function() {
+
+});
+```
+
+You can implement an `onclick` event handler which triggers when the user clicks on the element.
+
+When the click event happens you can use JS to update an HTML element:
+`document.getElementsByClassName('message')[0].textContent="Here is the message";`
+
+JSON syntax looks similar to JavaScript objects. It has object properties and their current values sandwhiched between a `{` and `}`. They’re often reffered to as ******************************key-value pairs******************************.
+JSON transmitted by API are sent as `bytes` and your application receives it as a `string`. They can be converted to JSobjects, but are not JSobjects by default. The `JSON.parse` method parses the string and constructs the JS object described by it.
+When requesting data from an API → `GET` request.
+
+Another way to request external data → using the JS `fetch()` method. Code for making a GET request to `/json/cats.json`:
+
+```
+fetch('/json/cats.json') **->** **makes a GET request to the URL specified.**
+  .then(response => response.json()) **->** ******************************************************************************************************************promise returned, takes the response and converts it to JSON******************************************************************************************************************
+  .then(data => { -> ******************************************************************-> also returns promise, the JSON object you're looking for******************************************************************
+    document.getElementById('message').innerHTML = JSON.stringify(data);
+  })
+```
+
+`[]`  → array
+`{}` → object
+`” “` → string
+
+`"id":0` → `id` is a key, `0` is the corresponding value.
+
+You can use a `forEach` method to loop through data in an array.
