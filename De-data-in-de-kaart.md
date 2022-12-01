@@ -48,4 +48,30 @@ Van mijn docent kreeg ik te horen dat het mogelijk was om je JSON bestand in te 
 `d3.json("../coordinates.json").then(d => console.log(d[0]))
     .catch(e => console.log("Laden niet gelukt"));`
 
-Ondanks dat ik het bestand kon console-loggen, 
+Ondanks dat ik het bestand kon console-loggen, wilde het me toch niet lukken. De coördinaten deden het namelijk niet in de kaart. Dus besloot ik om nogmaals naar de docent te gaan, die uitlegde dat ik er een function van moest maken aangezien hij dan pas begon met het inladen van de data in de kaart, wanneer de data ook echt was ingeladen. Dit hebben we op deze manier gedaan:
+
+`d3.json("../coordinates.json").then(d => {`
+     `makeMap(d)`
+     `console.log(d)`
+`})`
+
+Vervolgens hebben we alle code voor mijn kaart in een functie gezet, namelijk `makeMap()`. Toen werkte het!
+
+## Iteraties
+
+Ik heb het formaat van mijn JSON nogmaals verandert, dit keer heb ik het op deze manier gedaan:
+
+![image](https://user-images.githubusercontent.com/98404201/205176721-637e36b4-946e-4235-89bb-46cc29fdf7aa.png)
+
+Dit is namelijk hoe ik het online overal zag staan en dit werkte prima. `name` is hetgene wat in de popup komt.
+Vervolgens heb ik ervoor gezorgd dat **alle** katten met de juiste coördinaten in dit bestand kwamen te staan. Dit moest handmatig, aangezien ik de exacte coördinaten niet heb.
+
+Nog iets wat belangrijk was, is een loop die ervoor zorgt dat er voor alle verschillende katten een marker aangemaakt wordt. Ik heb hiervoor even met m'n docent gezeten, en uiteindelijk is dit er van gemaakt:
+
+![image](https://user-images.githubusercontent.com/98404201/205177338-25572391-f082-4343-b22a-d941ad6b0025.png)
+
+JavaScript loops zijn een beetje een mysterie voor mij, maar het wordt me al iets duidelijker. Het toegevoegde icoontje is een custom icon die ik heb aangemaakt. Hier heb ik eerder natuurlijk al mee gekloot, maar het leek me nog even niet mogelijk om voor iedere kat een eigen icoon toe te voegen. Daarom heb ik een algemene. Het ziet er beter uit dan de standaard marker en ook voorkomt het de chaos die zou ontstaan als ze allemaal hun eigen icoontjes zouden hebben. Op deze manier kun je ook goed zien waar de meeste katten vandaan komen: namelijk **de Verenigde Staten**, **Thailand** en **het Verenigd Koninkrijk**.
+
+![image](https://user-images.githubusercontent.com/98404201/205177791-afcee18c-d992-40b4-b28a-b4ce2df837eb.png)
+
+Ondanks dat ik het niet prachtig vind, ben ik er best blij mee. Wanneer je inzoomd, kun je in alle rust kijken naar de verschillende landen.
