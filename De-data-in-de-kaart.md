@@ -69,6 +69,7 @@ Vervolgens heb ik ervoor gezorgd dat **alle** katten met de juiste coördinaten 
 Nog iets wat belangrijk was, is een loop die ervoor zorgt dat er voor alle verschillende katten een marker aangemaakt wordt. Ik heb hiervoor even met m'n docent gezeten, en uiteindelijk is dit er van gemaakt:
 
 ![image](https://user-images.githubusercontent.com/98404201/205177338-25572391-f082-4343-b22a-d941ad6b0025.png)
+![image](https://user-images.githubusercontent.com/98404201/203825673-b6c2f157-ba33-49b3-8881-732753c13713.png)
 
 JavaScript loops zijn een beetje een mysterie voor mij, maar het wordt me al iets duidelijker. Het toegevoegde icoontje is een custom icon die ik heb aangemaakt. Hier heb ik eerder natuurlijk al mee gekloot, maar het leek me nog even niet mogelijk om voor iedere kat een eigen icoon toe te voegen. Daarom heb ik een algemene. Het ziet er beter uit dan de standaard marker en ook voorkomt het de chaos die zou ontstaan als ze allemaal hun eigen icoontjes zouden hebben. Op deze manier kun je ook goed zien waar de meeste katten vandaan komen: namelijk **de Verenigde Staten**, **Thailand** en **het Verenigd Koninkrijk**.
 
