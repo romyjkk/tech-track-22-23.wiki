@@ -18,4 +18,4 @@ Research
 - [Lessen week 6](https://github.com/romyjkk/tech-track-22-23/wiki/Lessen-week-6)
 
 Reflectie
-- [Reflectie]()
+- [Reflectie](https://github.com/romyjkk/tech-track-22-23/wiki/Reflectie)
