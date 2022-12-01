@@ -10,8 +10,8 @@ De code
 - [Filtreren](https://github.com/romyjkk/tech-track-22-23/wiki/Filtreren)
 
 Research
-- [Artikels]()
-- [Guest lecture 1]()
-- [Guest lecture 2]()
-- [Guest lecture 3]()
-- [Guest lecture 4]()
+- [Artikels en zelfstudie](https://github.com/romyjkk/tech-track-22-23/wiki/Artikels)
+- [Lessen & gastcollege week 1]()
+- [Lessen & gastcollege week 2]()
+- [Lessen & gastcollege week 3]()
+- [Lessen & gastcollege week 4]()
