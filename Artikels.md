@@ -66,3 +66,134 @@ Recursion allows us to stop mutating state variables. There’s also certain dat
 
 An array is a global object that’s used to store data in JavaScript. They consist of an ordered selection or list containing zero or more data types. They use numbered indices starting at `0`.
 They’re super usefull since they store multiple values in a single variable. Arrays can contain ******any****** data type.
+### **********************************Creating an array**********************************
+
+Syntax: `let Array = [];`
+
+This allows you to store multiple elements in a single variable instead of making a bunch of variables containing one element each.
+
+### ******************************************************Accessing items in an array******************************************************
+
+Accessing a specific item: `Array[0]`.
+
+You can also make an array like this: `let name = new Array("data", "data");` (may have inconsistencies/unexpected results.
+
+Arrays ******can****** contain other arrays.
+
+If you want to find out the index number of a specific item in an array, you can use `indexOf()`. If there’s no index number to be found the console will return `-1`.
+
+You can, for example, find the last item in an array by using the `length` property and applying that as the new index number:
+`const lastIndex = array.length - 1;`
+`array[lastIndex];`
+
+In order to acces items in a nested array, you need to add another index number to access the inner array.
+
+### ****************************************************Adding an item to an array****************************************************
+
+You can assign a new item to the array: `array[5] = "data";`.
+
+A better way to do this is by using the `push()` method. This adds an item to the end of the array:
+`array.push(”data”);`
+
+`array;`
+
+On the other hand, `unshift()` will add an item at the beginning of the array.
+
+### ********************************************************Removing items from an array********************************************************
+
+You can also **remove** items from arrays. You can use `splice()` for that. In the parameter you add two numbers, the first one is the index number that has to be removed and the second one is how many should be removed.
+`splice()` will change the original variable. If you don’t want this to happen, you can use `slice()` instead. You can assign the result to a new variable so the original one will remain unchanged.
+
+You can use the `concat()` method to return a new array.
+
+The `pop()` mehod will remove the last item in an array. This method is  preffered when possible, since the other items in the array will keep their index numbers.
+
+With `shift()` you can remove the first item of the array.
+
+### **Modifying values in array**
+
+You can overwrite any value in an array by assigning a new value using the assignment operator: `array[1] = "new value";`
+
+Another way to modify a value is using the `splice()` method with a new parameter:
+`array.splice(3, 1, “new value”);`
+
+### ************************************************Looping through an array************************************************
+
+You can loop through the entirety of an array with the `for` keyword, taking advantage of the `length` property:
+
+`for (let i = 0; i < array.length; i++) {`
+
+`console.log(i, array[i]);`
+
+`}`
+
+You can also use the `for ... of` loop:
+
+`for (let array of arrays) {`
+
+`console.log(array);`
+
+`}`
+
+This loop does not retrieve the index number of the elements in the array, but it’s generally a simpler, more concise way to loop thorugh an array.
+
+## Article - JavaScript Functions
+
+****************Function**************** → a block of code that performs an action or returns a value. They’re custom code defined by programmers that are reusable.
+
+### Defining a function
+
+Functions are defined with the `function` keyword.
+
+Calling a function: `name();`
+
+### Function parameters
+
+Using parameters you can additional functionality that will make the code more flexible.
+
+********************Parameters******************** → input that gets passed into functions as names and behave as local variables.
+
+Variables can be declared inside of functions, they’re known as ******************************local variables****************************** and only exist inside the function block.
+
+### Returning values
+
+You can pass multiple values into a parameter.
+
+### Function expressions
+
+You can create a ************************function expression************************ by assigning a function to a variable.
+
+You can turn it into an **********************************anonymous function********************************** (unnamed function).
+
+### Arrow functions
+
+A newer, more concise method of defining a function is an **************************************************arrow function expression**************************************************. They’re represented by `=>`. They’re always anonymous functins and a type of function expression.
+
+In the case of only one parameter, the parantheses can be excluded.
+
+## Article - How to use the filter() array method in JavaScript
+
+The `filter()` array method creates a new array with elements that fall under a given criteria from an existing array.
+
+Syntax:
+`var newArray = array.filter(function(item) {`
+
+`return condition;`
+
+`});`
+
+The `item` argument is the element in the array as `filter()` checks it against the condition.
+
+### Using `filter()` on an array of objects
+
+You can filter an array of different objects, syntax:
+
+`var newArray = arrays.filter(function(array) {`
+
+`return array.key == "Data";`
+
+`});`
+
+`console.log(newArray);`
+
+This will only show the specified key.
