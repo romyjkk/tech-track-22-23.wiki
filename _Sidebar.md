@@ -1,9 +1,6 @@
 Concept
 - [Mijn concept](https://github.com/romyjkk/tech-track-22-23/wiki/Concept)
 - [Data verzamelen](https://github.com/romyjkk/tech-track-22-23/wiki/Data-verzamelen)
-
-Visueel
-- [Schetsen](https://github.com/romyjkk/tech-track-22-23/wiki/Schetsen)
 - [De Website](https://github.com/romyjkk/tech-track-22-23/wiki/De-Website)
 
 De code
