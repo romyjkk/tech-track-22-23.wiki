@@ -52,3 +52,9 @@ En wanneer je op één van de knopjes drukt:
 ![image](https://user-images.githubusercontent.com/98404201/204311952-36240ced-3f15-40f0-8cbf-542d96a23a86.png)
 
 Ik moest er nu alleen nog voor zorgen dat de plaatjes in de bars zouden passen.
+
+# Making it fit
+
+Ik heb best moeilijk gedaan om ervoor te zorgen dat de foto's van de katten in de bars pasten. Aangezien het bars zijn, passen de foto's niet helemaal of moet ik ze heel klein maken, dat wilde ik liever niet. Dus besloot ik om de foto's zelf, door middel van Photoshop, juist te positioneren in de chart. Na een paar verschillende pogingen was ik tevreden:
+
+![image](https://user-images.githubusercontent.com/98404201/205069360-59b3f57d-57ac-4679-9d60-f2e4f9de05d0.png)
