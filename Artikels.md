@@ -364,3 +364,25 @@ fetch('/json/cats.json') **->** **makes a GET request to the URL specified.**
 `"id":0` → `id` is a key, `0` is the corresponding value.
 
 You can use a `forEach` method to loop through data in an array.
+
+# Week 4
+
+## Oh Snap! - Adam Argyle
+
+************************************************Handig voor storytelling************************************************
+
+Change the `direction` of scrollers.
+`overflow-block` is scrolling vertically.
+
+****Root scroller**** → top scroller.
+**********************************Implicit scroller********************************** → a nested scroller, anything that’s not a root scroller.
+
+******************************Scroll behavior****************************** → control if browser scroll should be instant or animated using CSS or JS.
+**************************************Overscroll behavior************************************** → should a nested scroller trap it’s inertia or not.
+************************************Overscroll effect************************************ → UI feedback informing users they’re at the beginning/end of a scroller.
+************************Scroll hint************************ → UI to help users see there’s room to scroll.
+
+**********************Scroll snap********************** → a way to scroll?
+Any child can be a ********snap******** destination.
+
+Altijd `overscroll-behavior: contain;` gebruiken. Anders scroll je door.
