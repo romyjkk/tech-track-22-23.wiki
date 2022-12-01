@@ -1,5 +1,5 @@
 Eén van de leukste gedeeltes van het project: de styling!
-Pas op het laatste moment ben ik echt begonnen met het stylen van m'n eigen site. Ik moest namelijk nog iets met storytelling doen, en ik had geen idee hoe. Dus begon ik maar gewoon. Ik zag in de laatste les iets van een klasgenootje die iets met `scroll-snap` werkte om van het ene deel van haar site naar de ander te gaan. Ik besloot om te kijken of zoiets mij ook wilde lukken, zodat ik een 4-delige website kon maken met op iedere "pagina" weer wat nieuws.
+Pas op het laatste moment ben ik echt begonnen met het stylen van m'n eigen site. Ik moest namelijk nog iets met storytelling doen, en ik had geen idee hoe. Dus begon ik maar gewoon. Ik zag in de laatste les iets van een klasgenootje die iets met `scroll-snap` werkte om van het ene deel van haar site naar de ander te gaan. Ik besloot om te kijken of zoiets mij ook wilde lukken, zodat ik een 4-delige website kon maken met op iedere "pagina" weer wat nieuws. Na wat gepruts lukte dit! Zo staat de content netjes in het midden en ik vind het ook een heel leuk effect.
 
 ## Algemeen
 
