@@ -15,7 +15,7 @@ Mijn docent gaf me wat handige tips. Zo zou ik kunnen beginnen met één kattens
 
 ## Eerste iteratie
 
-Ik denk dat ik begin met alleen katten. Het zal voor mij al lastig genoeg zijn om de elementen die ik er momenteel in wil te verwerken. Als dat allemaal lukt, moet ik er alleen achter komen hoe ik met radio buttons andere data in kaart kan brengen en dan kan ik er ook andere diersoorten inzetten, zoals honden, konijnen en vissen.
+Ik begin met alleen katten. Het zal voor mij al lastig genoeg zijn om de elementen die ik er momenteel in wil te verwerken. Als dat allemaal lukt, moet ik er alleen achter komen hoe ik met radio buttons andere data in kaart kan brengen en dan kan ik er ook andere diersoorten inzetten, zoals honden, konijnen en vissen.
 
 ## Schetsen
 
@@ -24,3 +24,17 @@ Ik denk dat ik begin met alleen katten. Het zal voor mij al lastig genoeg zijn o
 Mijn idee is om de data op deze manier te weergeven. Hoe ik het precies ga doen met feitjes weet ik nog niet helemaal, maar waarschijnlijk word dit on-click of als je er overheen hovert (als een tooltip maybe?).
 
 ![cat worldmap with details](https://user-images.githubusercontent.com/98404201/201360707-3cfd23b3-b6c2-4bd7-b849-128c5a2b3201.png)
+
+## Meer iteraties
+
+Uiteindelijk heb ik ervoor gekozen om wat minder data te weergeven in de map, en er nog iets anders aan toe te voegen: een custom barchart (zie [barchart](https://github.com/romyjkk/tech-track-22-23/wiki/Het-maken-van-de-barchart)). In de map wil ik alleen de naam van de katten toevoegen, met leuke icoontjes in plaats van de standaard Leaflet markers.
+
+Uiteindelijk ziet dit er zo uit:
+
+![image](https://user-images.githubusercontent.com/98404201/205170010-3868f0ca-ca9e-4bfe-aa43-c7c0378677cd.png)
+
+Ik moet zeggen dat ik er niet heel tevreden mee ben, het ziet er nogal rommelig uit. Helaas heb ik de exacte coördinaten waar deze katten vandaan komen niet kunnen vinden dus kan ik ze niet altijd op de perfecte plek neerzetten. Ook kun je, wanneer je meerdere items op dezelfde plek neerzet, deze items niet zien, aangezien ze bovenop elkaar staan. Daarom heb ik degenen die uit hetzelfde land kwamen net even ergens anders in het land gezet zodat je er ook nog doorheen kunt klikken. Lees [hier](https://github.com/romyjkk/tech-track-22-23/wiki/Eerste-stapjes) en [hier](https://github.com/romyjkk/tech-track-22-23/wiki/De-data-in-de-kaart) meer over het maken van de map.
+
+## De toevoeging
+
+Zoals ik eerder al heb beschreven, had ik het idee om een extra chart te maken: de barchart, wat niet echt een barchart is.
