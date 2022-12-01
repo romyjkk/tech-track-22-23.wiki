@@ -1,4 +1,4 @@
-# De eerste datasets
+# De datasets
 
 ![download (32)](https://user-images.githubusercontent.com/98404201/199715413-be566784-c658-4506-84dd-bc0bb4259424.jpg)
 
@@ -29,8 +29,21 @@ Vervolgens heb ik met de regel `import myJson from '../data.json' assert {type: 
 
 ![image](https://user-images.githubusercontent.com/98404201/199751307-c0fed8fe-6ad3-451e-afc6-1ab2b52e0886.png)
 
-Geen idee waarom het er zo vreemd uitziet, maar het werkt! Dus ik ben blij.
+Geen idee waarom het er zo vreemd uitziet, maar het werkt! Dus ik ben blij. Op [deze](https://github.com/romyjkk/tech-track-22-23/wiki/De-data-in-de-kaart) pagina kun je meer vinden over mijn kaart en hoe ik de data hierin geladen heb.
 
 ## Meer data
 
-Ik wil niet alleen het ras en waar zij vandaan komen showcasen, maar ook wat feitjes en foto's. Ik weet niet of het mogelijk is om foto's in een json bestand te zetten dus dat moet ik maar even gaan opzoeken.
+Ik wil niet alleen het ras en waar zij vandaan komen visualiseren, maar ook de top 10 katten in verschillende werelddelen/landen. Hier heb ik dus nog wat meer voor moeten zoeken en uiteindelijk heb ik de volgende datasets kunnen vinden:
+- [Populariteit in de hele wereld](https://www.dailypaws.com/living-with-pets/pet-compatibility/most-popular-cat-breeds)
+- [Populariteit in Europa](https://www.hepper.com/european-cat-breeds/)
+- [Populariteit in de Verenigde Staten](https://www.petinsurance.com/healthzone/pet-breeds/cat-breeds/lifestyle-cat-breeds/top-10-cat-breeds/)
+- [Populariteit in Japan](https://japaninsider.com/the-top-10-most-popular-breeds-of-cats-in-japan/)
+- [Populariteit in Australië](https://honey.nine.com.au/pets/most-popular-cat-breeds-australia/cb2e0ac3-cf07-4be9-8973-f7a24ce1cad4#2)
+
+Helaas heb ik het uiteindelijk niet volledig per werelddeel gedaan. Ik kon namelijk voor een aantal werelddelen niks vinden dus daarom heb ik er een aantal landen bij gezet uit deze werelddelen, zoals Japan en Australië.
+
+Vervolgens heb ik een nieuw JSON bestand aangemaakt waar ik deze katten op deze manier in heb gezet:
+
+![image](https://user-images.githubusercontent.com/98404201/205175716-8f558d90-634d-42dd-b1a9-5ddc39e76e4c.png)
+
+Door ze allemaal een category te geven kan ik later aan de slag met [filtreren](https://github.com/romyjkk/tech-track-22-23/wiki/Filtreren). Voor ieder land/werelddeel heb ik deze stap herhaalt.
