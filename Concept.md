@@ -37,4 +37,6 @@ Ik moet zeggen dat ik er niet heel tevreden mee ben, het ziet er nogal rommelig 
 
 ## De toevoeging
 
-Zoals ik eerder al heb beschreven, had ik het idee om een extra chart te maken: de barchart, wat niet echt een barchart is.
+Zoals ik eerder al heb beschreven, had ik het idee om een extra chart te maken: de barchart, wat niet echt een barchart is. In plaats van bars zie je katten, in een top 10. In deze bar chart ga je namelijk zien welke katten in welke werelddelen/landen het populairst zijn. Ik ga hiervoor gebruik maken van een filter en met tooltips kun je bekijken welke katten het allemaal zijn. Mocht je meer willen weten over het proces, kun je dat [hier](https://github.com/romyjkk/tech-track-22-23/wiki/Het-maken-van-de-barchart) vinden. Dit is uiteindelijk hoe de 'barchart' eruit ziet:
+
+![image](https://user-images.githubusercontent.com/98404201/205173214-148af2cc-2149-4138-b804-871af962ebc0.png)
