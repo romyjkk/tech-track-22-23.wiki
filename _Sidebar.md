@@ -5,7 +5,7 @@ Concept
 
 De code
 - [De kaart](https://github.com/romyjkk/tech-track-22-23/wiki/Eerste-stapjes)
-- [Data inladen in de kaart](https://github.com/romyjkk/tech-track-22-23/wiki/De-data-in-de-kaart)
+- [Data inladen in de kaart](https://github.com/romyjkk/tech-track-22-23/wiki/De-kaart)
 - [Het maken van de barchart](https://github.com/romyjkk/tech-track-22-23/wiki/Het-maken-van-de-barchart)
 - [Filtreren](https://github.com/romyjkk/tech-track-22-23/wiki/Filtreren)
 
