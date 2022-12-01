@@ -61,3 +61,8 @@ Recursion allows us to stop mutating state variables. There’s also certain dat
 **Partial application** means that you apply a few arguments to a function at a time and return another function that is applied to more arguments.
 
 **Function composition** allows us to take two or more functions and return them into one function that does exactly what those two do. Composition allows you to structure your code out of re-usable functions, to stop repeating yourself.
+
+## Article - JavaScript Arrays
+
+An array is a global object that’s used to store data in JavaScript. They consist of an ordered selection or list containing zero or more data types. They use numbered indices starting at `0`.
+They’re super usefull since they store multiple values in a single variable. Arrays can contain ******any****** data type.
