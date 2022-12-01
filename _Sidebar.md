@@ -15,3 +15,6 @@ Research
 - [Lessen & gastcollege week 2](https://github.com/romyjkk/tech-track-22-23/wiki/Lessen-&-gastcollege-week-2)
 - [Lessen & gastcollege week 3](https://github.com/romyjkk/tech-track-22-23/wiki/Lessen-&-gastcollege-week-3)
 - [Gastcollege week 4](https://github.com/romyjkk/tech-track-22-23/wiki/Gastcollege-week-4)
+
+Reflectie
+- [Reflectie]()
